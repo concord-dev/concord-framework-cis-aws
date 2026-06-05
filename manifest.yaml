@@ -1,0 +1,14 @@
+apiVersion: concord.dev/v1
+kind: Framework
+metadata:
+  id: cis-aws
+  name: CIS AWS Foundations
+  version: v0.1.0
+  description: "CIS AWS Foundations Benchmark baseline."
+  authors: ["concord-dev"]
+
+spec:
+  control_packs:
+    - source: ghcr.io/concord-dev/concord-controlpack-cis-aws
+      version: ^v0.1.0
+      reason: "Primary CIS AWS Foundations control set"
